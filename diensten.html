@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diensten | Alju Logistics</title>
+  <meta name="description" content="Van warehousing tot 24-uurs distributie en transport: Alju Logistics heeft voor elke vracht de juiste oplossing.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alju: { teal: '#68ccd1', dark: '#454545', gray: '#787878', light: '#f7f7f7' }
+          },
+          fontFamily: { sans: ['Source Sans Pro', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .nav-link { transition: color 0.2s; }
+    .nav-link:hover { color: #68ccd1; }
+    .service-card { transition: transform 0.2s, box-shadow 0.2s; }
+    .service-card:hover { transform: translateY(-4px); box-shadow: 0 20px 40px rgba(0,0,0,0.12); }
+    .mobile-menu { display: none; }
+    .mobile-menu.open { display: block; }
+    @media (max-width: 768px) { .desktop-nav { display: none; } .hamburger { display: block; } }
+    @media (min-width: 769px) { .hamburger { display: none; } }
+  </style>
+  <script defer src="https://analytics.code-lieshout.nl/prikkel" data-website-id="WEBSITE_ID_PLACEHOLDER"></script>
+</head>
+<body class="font-sans text-alju-dark bg-white">
+
+  <!-- NAVBAR -->
+  <nav class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 flex items-center justify-between h-16">
+      <a href="index.html" class="flex items-center">
+        <img src="images/logo.png" alt="Alju Logistics logo" class="h-10 w-auto cursor-pointer">
+      </a>
+      <div class="desktop-nav flex items-center gap-6 text-sm font-semibold text-alju-dark">
+        <a href="index.html" class="nav-link">Vacature</a>
+        <a href="diensten.html" class="nav-link text-alju-teal">Diensten</a>
+        <a href="over-ons.html" class="nav-link">Over ons</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="mailto:barry@alju.nl" style="background:#68ccd1;" class="text-white px-5 py-2 rounded-full text-sm font-semibold cursor-pointer hover:opacity-90 transition-opacity">Solliciteer direct</a>
+      </div>
+      <button class="hamburger p-2 rounded cursor-pointer" onclick="document.getElementById('mobileMenu3').classList.toggle('open')">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu3" class="mobile-menu bg-white border-t border-gray-100 px-4 py-4 space-y-3 text-sm font-semibold">
+      <a href="index.html" class="block nav-link">Vacature</a>
+      <a href="diensten.html" class="block text-alju-teal">Diensten</a>
+      <a href="over-ons.html" class="block nav-link">Over ons</a>
+      <a href="contact.html" class="block nav-link">Contact</a>
+      <a href="mailto:barry@alju.nl" style="background:#68ccd1;" class="block text-white px-5 py-2 rounded-full text-center cursor-pointer">Solliciteer direct</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="relative py-20 bg-alju-dark text-white overflow-hidden">
+    <div class="absolute inset-0 opacity-20">
+      <img src="images/warehouse1.jpg" alt="" class="w-full h-full object-cover">
+    </div>
+    <div class="relative max-w-6xl mx-auto px-4 text-center">
+      <span class="text-alju-teal text-sm font-bold uppercase tracking-widest">Wat we doen</span>
+      <h1 class="text-4xl md:text-5xl font-black mt-2">Onze diensten</h1>
+      <p class="text-white/70 mt-4 max-w-xl mx-auto">Als logistieke partner verzorgen we veel meer dan je transport. We slaan je goederen op, distribueren ze razendsnel en staan je bij met onze home delivery service.</p>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="py-12 bg-alju-light">
+    <div class="max-w-3xl mx-auto px-4 text-center">
+      <p class="text-alju-gray text-lg leading-relaxed">We slaan je rolcontainers, pallets en losse items op in ons eigen warehouse <strong class="text-alju-dark">(10.000 m² opslagruimte)</strong>, distribueren deze razendsnel naar de gewenste bestemming, en staan je bij met onze home delivery service. Ook fijn: je hebt <strong class="text-alju-dark">24/7 inzicht</strong> in de status van je voorraad en vracht via ons eigen warehouse management systeem (WMS).</p>
+    </div>
+  </section>
+
+  <!-- DIENSTEN CARDS -->
+  <section class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-8">
+
+      <!-- Warehousing -->
+      <div class="service-card bg-alju-light rounded-2xl overflow-hidden cursor-pointer">
+        <div class="h-48 overflow-hidden">
+          <img src="images/warehouse1.jpg" alt="Warehousing" class="w-full h-full object-cover">
+        </div>
+        <div class="p-6">
+          <div class="w-12 h-12 bg-alju-teal rounded-full flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+          </div>
+          <h3 class="text-xl font-black text-alju-dark mb-3">/warehousing</h3>
+          <p class="text-alju-gray">Op- en overslag is bij ons in goede handen. We slaan je goederen op in ons warehouse en brengen ze op het gewenste moment naar hun bestemming.</p>
+          <a href="contact.html" class="mt-4 inline-block text-alju-teal font-semibold text-sm hover:underline cursor-pointer">Book now →</a>
+        </div>
+      </div>
+
+      <!-- 24-uurs distributie -->
+      <div class="service-card bg-alju-light rounded-2xl overflow-hidden cursor-pointer">
+        <div class="h-48 overflow-hidden">
+          <img src="images/scan1.jpg" alt="24-uurs distributie" class="w-full h-full object-cover">
+        </div>
+        <div class="p-6">
+          <div class="w-12 h-12 bg-alju-teal rounded-full flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3 class="text-xl font-black text-alju-dark mb-3">/24-uurs-distributie</h3>
+          <p class="text-alju-gray">In Nederland leveren we je goederen binnen 24 uur. Een harde belofte, die we waarmaken dankzij onze ervaren planners en flexibele chauffeurs.</p>
+          <a href="contact.html" class="mt-4 inline-block text-alju-teal font-semibold text-sm hover:underline cursor-pointer">Book now →</a>
+        </div>
+      </div>
+
+      <!-- Transport -->
+      <div class="service-card bg-alju-light rounded-2xl overflow-hidden cursor-pointer">
+        <div class="h-48 overflow-hidden">
+          <img src="images/scan2.jpg" alt="Transport" class="w-full h-full object-cover">
+        </div>
+        <div class="p-6">
+          <div class="w-12 h-12 bg-alju-teal rounded-full flex items-center justify-center mb-4">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10l1 1h1m8-1h1l1-1 1-4h-9m0 0V8m0 3H3"/></svg>
+          </div>
+          <h3 class="text-xl font-black text-alju-dark mb-3">/transport</h3>
+          <p class="text-alju-gray">Van koel- en kooiaaptransport tot en met tautliners en sneltransport: we hebben voor elke vracht de juiste logistieke oplossing in huis.</p>
+          <a href="contact.html" class="mt-4 inline-block text-alju-teal font-semibold text-sm hover:underline cursor-pointer">Book now →</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Home Delivery + WMS -->
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-8 mt-8">
+      <div class="service-card bg-alju-teal text-white rounded-2xl p-8 cursor-pointer">
+        <div class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center mb-4">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h3 class="text-xl font-black mb-3">/home delivery</h3>
+        <p class="text-white/90">We bezorgen goederen rechtstreeks bij de eindconsument. Betrouwbaar, op tijd en met de service die jouw klanten verdienen.</p>
+      </div>
+      <div class="service-card bg-alju-dark text-white rounded-2xl p-8 cursor-pointer">
+        <div class="w-12 h-12 bg-alju-teal rounded-full flex items-center justify-center mb-4">
+          <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+        </div>
+        <h3 class="text-xl font-black mb-3">24/7 WMS Inzicht</h3>
+        <p class="text-white/80">Via ons eigen Warehouse Management Systeem heb je altijd inzicht in de status van je voorraad en vracht, dag en nacht.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPOEDRIT -->
+  <section class="py-16 bg-alju-teal text-white text-center">
+    <div class="max-w-2xl mx-auto px-4">
+      <h2 class="text-3xl font-black mb-4">Spoedrit nodig?</h2>
+      <p class="text-white/90 mb-6">Of we je goederen nou moeten ophalen, opslaan of leveren: als logistieke partner helpen we je graag. Neem contact met ons op — we staan je met plezier te woord!</p>
+      <a href="contact.html" class="bg-white text-alju-teal px-8 py-3 rounded-full font-bold cursor-pointer hover:bg-alju-light transition-colors duration-200 inline-block">Neem contact op</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-alju-dark text-white py-10">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-8">
+      <div>
+        <img src="images/logo.png" alt="Alju Logistics" class="h-10 mb-4 brightness-0 invert">
+        <p class="text-white/60 text-sm">Voor elke vracht het juiste transport.</p>
+      </div>
+      <div>
+        <h4 class="font-bold mb-3 text-alju-teal">Diensten</h4>
+        <ul class="space-y-2 text-sm text-white/60">
+          <li><a href="diensten.html" class="hover:text-alju-teal transition-colors duration-200 cursor-pointer">Warehousing</a></li>
+          <li><a href="diensten.html" class="hover:text-alju-teal transition-colors duration-200 cursor-pointer">24-uurs distributie</a></li>
+          <li><a href="diensten.html" class="hover:text-alju-teal transition-colors duration-200 cursor-pointer">Transport</a></li>
+          <li><a href="diensten.html" class="hover:text-alju-teal transition-colors duration-200 cursor-pointer">Home delivery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold mb-3 text-alju-teal">Contact</h4>
+        <ul class="space-y-2 text-sm text-white/60">
+          <li>📞 <a href="tel:0412745030" class="hover:text-alju-teal transition-colors duration-200">0412 745 030</a></li>
+          <li>✉️ <a href="mailto:info@alju.nl" class="hover:text-alju-teal transition-colors duration-200">info@alju.nl</a></li>
+          <li>📍 Molenweg 93, 5349 AC Oss</li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto px-4 pt-8 mt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-2 text-xs text-white/40">
+      <p>&copy; 2026 Alju Logistics. Alle rechten voorbehouden.</p>
+      <p>Gebouwd door <a href="https://www.code-lieshout.nl" class="text-alju-teal hover:underline">Code Lieshout</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

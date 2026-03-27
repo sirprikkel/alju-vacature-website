@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Over ons | Alju Logistics</title>
+  <meta name="description" content="Alju is een logistieke partner gevestigd in het Brabantse Oss. Opgericht in 2008, met wortels die verder teruggaan.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alju: { teal: '#68ccd1', dark: '#454545', gray: '#787878', light: '#f7f7f7' }
+          },
+          fontFamily: { sans: ['Source Sans Pro', 'sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .nav-link { transition: color 0.2s; }
+    .nav-link:hover { color: #68ccd1; }
+    .mobile-menu { display: none; }
+    .mobile-menu.open { display: block; }
+    @media (max-width: 768px) { .desktop-nav { display: none; } .hamburger { display: block; } }
+    @media (min-width: 769px) { .hamburger { display: none; } }
+  </style>
+  <script defer src="https://analytics.code-lieshout.nl/prikkel" data-website-id="WEBSITE_ID_PLACEHOLDER"></script>
+</head>
+<body class="font-sans text-alju-dark bg-white">
+
+  <!-- NAVBAR -->
+  <nav class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 flex items-center justify-between h-16">
+      <a href="index.html" class="flex items-center">
+        <img src="images/logo.png" alt="Alju Logistics logo" class="h-10 w-auto cursor-pointer">
+      </a>
+      <div class="desktop-nav flex items-center gap-6 text-sm font-semibold text-alju-dark">
+        <a href="index.html" class="nav-link">Vacature</a>
+        <a href="diensten.html" class="nav-link">Diensten</a>
+        <a href="over-ons.html" class="nav-link text-alju-teal">Over ons</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="mailto:barry@alju.nl" style="background:#68ccd1;" class="text-white px-5 py-2 rounded-full text-sm font-semibold cursor-pointer hover:opacity-90 transition-opacity">Solliciteer direct</a>
+      </div>
+      <button class="hamburger p-2 rounded cursor-pointer" onclick="document.getElementById('mobileMenu2').classList.toggle('open')">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobileMenu2" class="mobile-menu bg-white border-t border-gray-100 px-4 py-4 space-y-3 text-sm font-semibold">
+      <a href="index.html" class="block nav-link">Vacature</a>
+      <a href="diensten.html" class="block nav-link">Diensten</a>
+      <a href="over-ons.html" class="block text-alju-teal">Over ons</a>
+      <a href="contact.html" class="block nav-link">Contact</a>
+      <a href="mailto:barry@alju.nl" style="background:#68ccd1;" class="block text-white px-5 py-2 rounded-full text-center cursor-pointer">Solliciteer direct</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="relative py-20 bg-alju-dark text-white overflow-hidden">
+    <div class="absolute inset-0 opacity-20">
+      <img src="images/warehouse1.jpg" alt="" class="w-full h-full object-cover">
+    </div>
+    <div class="relative max-w-6xl mx-auto px-4 text-center">
+      <span class="text-alju-teal text-sm font-bold uppercase tracking-widest">Het bedrijf</span>
+      <h1 class="text-4xl md:text-5xl font-black mt-2">Over Alju</h1>
+      <p class="text-white/70 mt-4 max-w-xl mx-auto">Alju is een logistieke partner gevestigd in het Brabantse Oss. Voor elke vracht hebben we de juiste oplossing in huis.</p>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="text-alju-teal text-sm font-bold uppercase tracking-widest">Wie zijn wij</span>
+        <h2 class="text-3xl font-black text-alju-dark mt-2 mb-4">Meer dan transport</h2>
+        <p class="text-alju-gray mb-4">Alju is een logistieke partner gevestigd in het Brabantse Oss. Voor elke vracht hebben we de juiste oplossing in huis. Natuurlijk speelt ons ruime warehouse en diverse wagenpark daarbij een belangrijke rol. Maar het échte verschil maken we met onze mensen. Die zijn namelijk zonder uitzondering bereid om een extra stap te zetten voor onze klanten.</p>
+        <p class="text-alju-gray">De diversiteit aan goederen die we opslaan en vervoeren is bovendien groot: van lenzenvloeistof en paneermeel tot en met designerlampen en motoren.</p>
+      </div>
+      <div class="rounded-2xl overflow-hidden shadow-lg">
+        <img src="images/hero.jpg" alt="Alju Logistics" class="w-full h-72 object-cover">
+      </div>
+    </div>
+  </section>
+
+  <!-- AVONTUURLIJKE WORTELS -->
+  <section class="py-16 bg-alju-light">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+      <div class="rounded-2xl overflow-hidden shadow-lg">
+        <img src="images/scan3.jpg" alt="Alju historisch" class="w-full h-72 object-cover">
+      </div>
+      <div>
+        <span class="text-alju-teal text-sm font-bold uppercase tracking-widest">Onze geschiedenis</span>
+        <h2 class="text-3xl font-black text-alju-dark mt-2 mb-4">Avontuurlijke wortels</h2>
+        <p class="text-alju-gray mb-4">Alju is in 2008 opgericht. Maar onze wortels liggen veel verder terug in de tijd. Alfons De Bruyn reed in de jaren 70 en 80 al vrachten naar avontuurlijke bestemmingen als Oezbekistan, Koeweit en Afghanistan. Tegenwoordig zoeken we het dichter bij huis, maar Alfons legde het fundament voor ons bedrijf.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- AANGENAAM WERKEN -->
+  <section class="py-16 bg-alju-dark text-white">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <span class="text-alju-teal text-sm font-bold uppercase tracking-widest">Werkcultuur</span>
+      <h2 class="text-3xl font-black mt-2 mb-4">Aangenaam werken</h2>
+      <p class="text-white/80 max-w-2xl mx-auto mb-12">Bij Alju is het aangenaam werken. We zijn een jonge club die hard werkt en veel voor elkaar over heeft. Onze chauffeurs, planners, warehouse- en administratief medewerkers zijn professionele collega's, maar ook vrienden. Samen hard werken én genieten: dat staat bij Alju hoog in het vaandel.</p>
+      <div class="grid md:grid-cols-3 gap-6 max-w-3xl mx-auto">
+        <div class="bg-white/10 rounded-2xl p-6">
+          <div class="w-12 h-12 bg-alju-teal rounded-full flex items-center justify-center mx-auto mb-3">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h3 class="font-bold mb-1">Hecht team</h3>
+          <p class="text-white/60 text-sm">Collega's die ook vrienden zijn</p>
+        </div>
+        <div class="bg-white/10 rounded-2xl p-6">
+          <div class="w-12 h-12 bg-alju-teal rounded-full flex items-center justify-center mx-auto mb-3">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <h3 class="font-bold mb-1">Snel schakelen</h3>
+          <p class="text-white/60 text-sm">Flexibel en proactief in alles wat we doen</p>
+        </div>
+        <div class="bg-white/10 rounded-2xl p-6">
+          <div class="w-12 h-12 bg-alju-teal rounded-full flex items-center justify-center mx-auto mb-3">
+            <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <h3 class="font-bold mb-1">Betrouwbaar</h3>
+          <p class="text-white/60 text-sm">Harde beloftes die we altijd waarmaken</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-16 bg-alju-teal text-white text-center">
+    <div class="max-w-xl mx-auto px-4">
+      <h2 class="text-3xl font-black mb-4">Kom werken bij Alju!</h2>
+      <p class="text-white/90 mb-6">Bekijk onze openstaande vacature voor Ervaren Planner (fulltime).</p>
+      <a href="index.html" class="bg-white text-alju-teal px-8 py-3 rounded-full font-bold cursor-pointer hover:bg-alju-light transition-colors duration-200 inline-block">Bekijk de vacature</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-alju-dark text-white py-10">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-8">
+      <div>
+        <img src="images/logo.png" alt="Alju Logistics" class="h-10 mb-4 brightness-0 invert">
+        <p class="text-white/60 text-sm">Voor elke vracht het juiste transport.</p>
+      </div>
+      <div>
+        <h4 class="font-bold mb-3 text-alju-teal">Diensten</h4>
+        <ul class="space-y-2 text-sm text-white/60">
+          <li><a href="diensten.html" class="hover:text-alju-teal transition-colors duration-200 cursor-pointer">Warehousing</a></li>
+          <li><a href="diensten.html" class="hover:text-alju-teal transition-colors duration-200 cursor-pointer">24-uurs distributie</a></li>
+          <li><a href="diensten.html" class="hover:text-alju-teal transition-colors duration-200 cursor-pointer">Transport</a></li>
+          <li><a href="diensten.html" class="hover:text-alju-teal transition-colors duration-200 cursor-pointer">Home delivery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold mb-3 text-alju-teal">Contact</h4>
+        <ul class="space-y-2 text-sm text-white/60">
+          <li>📞 <a href="tel:0412745030" class="hover:text-alju-teal transition-colors duration-200">0412 745 030</a></li>
+          <li>✉️ <a href="mailto:info@alju.nl" class="hover:text-alju-teal transition-colors duration-200">info@alju.nl</a></li>
+          <li>📍 Molenweg 93, 5349 AC Oss</li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto px-4 pt-8 mt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-2 text-xs text-white/40">
+      <p>&copy; 2026 Alju Logistics. Alle rechten voorbehouden.</p>
+      <p>Gebouwd door <a href="https://www.code-lieshout.nl" class="text-alju-teal hover:underline">Code Lieshout</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
